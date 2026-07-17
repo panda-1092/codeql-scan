@@ -1,0 +1,9 @@
+{
+  "name": "dependabot-lab",
+  "version": "1.0.0",
+  "description": "Dependabot Lab",
+  "private": true,
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
